@@ -12,4 +12,4 @@ while True:
 
     elif guess<num:
         print("Number you guessed is smaller than Scerete number")
-        
+
